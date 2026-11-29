@@ -1,0 +1,5 @@
+UI Pattern Atlas by ydj515
+https://github.com/ydj515/ui-pattern-atlas
+Revision: f12e0348ff4bd6f7414ae4478b9a28cea54bd1c6
+Original: https://ui-pattern-atlas.pages.dev/
+Mirrored under the MIT license; deployment-only routing changes.
